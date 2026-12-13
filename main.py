@@ -8,8 +8,8 @@ about the sleepy face in the glass, then proof that coffee is already made.
 import os
 
 NOTE = (
-    "Morning, gorgeous — that pillow hair is doing its own thing "
-    "and I love it. Coffee's in the blue mug by the sink."
+    "Morning, gorgeous — pillow hair and all, you're still my "
+    "favorite view. Coffee's in the blue mug by the sink."
 )
 
 
